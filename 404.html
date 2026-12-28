@@ -5,27 +5,27 @@
 <title>Page introuvable · Berinserg</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<link rel="icon" href="/profil.png">
+<meta name="theme-color" content="#453aa8" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#d0cafd" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/icone-192.png">
 <style>
-:root{--bg:#f5f3ee;--tx:#111114;--mut:#6b6b72;--glow1:rgba(123,108,246,.18);--glow2:rgba(31,181,163,.12)}
-@media (prefers-color-scheme:dark){:root{--bg:#0b0b0d;--tx:#f5f5f7;--mut:#9a9aa1;--glow1:rgba(123,108,246,.26);--glow2:rgba(31,181,163,.14)}}
-html{background:var(--bg)}
-body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;box-sizing:border-box;color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;letter-spacing:0;-webkit-font-smoothing:antialiased;text-align:center}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(70% 45% at 20% 0%,var(--glow1),transparent 70%),radial-gradient(60% 40% at 100% 100%,var(--glow2),transparent 70%)}
-main{max-width:340px;animation:up .7s cubic-bezier(.2,.8,.2,1) both}
-.logo{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;background:radial-gradient(90% 90% at 25% 0%,rgba(123,108,246,.55),rgba(123,108,246,0) 100%),linear-gradient(160deg,#2f2873 0%,#16133a 60%,#0d0c1c 100%);display:grid;place-items:center;}
-.logo svg{width:28px;height:41px;transform:translateX(2px)}
-.k{font-size:15px;font-weight:600;color:var(--mut)}
-h1{font-size:28px;font-weight:800;letter-spacing:-.03em;margin:8px 0 10px}
-p{font-size:17px;line-height:1.5;color:var(--mut);margin:0 0 26px}
-a{display:inline-block;padding:15px 24px;border-radius:16px;background:var(--tx);color:var(--bg);font-size:17px;font-weight:600;text-decoration:none}
-@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){main{animation:none}}
+:root{color-scheme:light dark;--top:#d0cafd;--base:#f6f4fd;--tx:#1c1845;--mut:#4f4876;--sur:#4f4876;--card:#fdfcff;--veil:rgba(109,93,252,.13);--btn:#4f42c9;--onb:#fff;--tile:rgba(255,255,255,.5);--tileb:#fff;--tilem:#3a2fa8;--sheet:#fff;--soft:rgba(109,93,252,.12);--ov:rgba(60,48,130,.2);--omb:0 18px 40px -18px rgba(70,54,160,.36);--foc:#4f42c9;--o1:.34;--o2:.4;--sh:rgba(50,40,110,.24);--fil:rgba(74,60,176,.4)}
+@media (prefers-color-scheme:dark){:root{--top:#453aa8;--base:#141233;--tx:#fff;--mut:#cdc7ea;--sur:#e4e0fa;--card:#231d56;--veil:rgba(255,255,255,.12);--btn:#ebe6fb;--onb:#1c1845;--tile:rgba(255,255,255,.13);--tileb:rgba(255,255,255,.3);--tilem:#fff;--sheet:#27225f;--soft:rgba(179,162,255,.16);--ov:rgba(14,11,44,.42);--omb:0 18px 40px -18px rgba(6,4,28,.6);--foc:#c9bdff;--o1:.8;--o2:.55;--sh:rgba(6,4,28,.4);--fil:rgba(255,255,255,.4)}}
+html{background:var(--top)}
+body{margin:0;position:relative;z-index:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:calc(32px + env(safe-area-inset-top,0px)) 24px calc(32px + env(safe-area-inset-bottom,0px));box-sizing:border-box;background:var(--base);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-align:center}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(75% 30% at 50% 43%,rgb(196 181 253/var(--o2)),transparent 100%),radial-gradient(95% 40% at 8% 22%,rgb(109 93 252/var(--o1)),transparent 100%),radial-gradient(80% 34% at 100% 56%,rgb(139 92 246/var(--o2)),transparent 100%),linear-gradient(var(--top),var(--top) 40px,transparent 80%)}
+main{width:100%;max-width:340px}
+.b{display:block;width:64px;height:99px;margin:0 auto 32px;filter:drop-shadow(0 10px 14px var(--sh))}
+.k{font-size:15px;font-weight:600;color:var(--sur)}
+h1{font-size:28px;line-height:34px;font-weight:700;letter-spacing:-.03em;margin:8px 0 12px;text-wrap:balance}
+p{font-size:17px;line-height:26px;color:var(--sur);margin:0 0 32px;text-wrap:balance}
+a{display:block;padding:14px 24px;border-radius:16px;background:var(--btn);color:var(--onb);font-size:17px;line-height:24px;font-weight:600;text-decoration:none}
+a:focus-visible{outline:2.5px solid var(--foc);outline-offset:4px}
 </style>
 </head>
 <body>
 <main>
- <div class="logo" aria-hidden="true"><svg viewBox="44 26 116 168"><path fill="#fff" d="M50 30H100A30 30 0 0 1 100 90H50Z"/><path fill="#fff" d="M50 100H108A45 45 0 0 1 108 190H50Z"/></svg></div>
+ <picture><source media="(prefers-color-scheme:dark)" srcset="/b-nacre.webp"><img class="b" src="/b-indigo.webp" alt="" width="219" height="338"></picture>
  <div class="k">Erreur 404</div>
  <h1>Cette page n'existe pas</h1>
  <p>Le lien est peut-être incomplet ou la page a changé d'adresse.</p>
