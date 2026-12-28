@@ -21,6 +21,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="profil.png">
 <link rel="apple-touch-icon" href="profil.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://berinserg.fr/#org","name":"Berinserg","url":"https://berinserg.fr/","logo":"https://berinserg.fr/profil.png","sameAs":["https://instagram.com/berinserg"]},
+{"@type":"WebSite","name":"Berinserg","url":"https://berinserg.fr/","inLanguage":"fr","publisher":{"@id":"https://berinserg.fr/#org"}},
+{"@type":"WebApplication","name":"MonBudget","url":"https://berinserg.github.io/monbudget/","applicationCategory":"FinanceApplication","operatingSystem":"iOS, Android, Web","inLanguage":"fr","description":"Ton budget du mois, enfin clair : revenus, charges, abonnements et projets, avec ce qu’il te reste vraiment.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@id":"https://berinserg.fr/#org"}},
+{"@type":"WebApplication","name":"Curio","url":"https://berinserg.github.io/curio/","applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android, Web","inLanguage":"fr","description":"Passé, présent, futur : chaque jour, une vidéo, une lecture et quelques exercices pour comprendre un sujet et savoir le raconter.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@id":"https://berinserg.fr/#org"}}
+]}
+</script>
 <style>
 :root{--bg:#f5f3ee;--card:#ffffff;--tx:#111114;--mut:#6b6b72;--line:rgba(60,60,67,.14);--glow1:rgba(123,108,246,.18);--glow2:rgba(31,181,163,.12)}
 @media (prefers-color-scheme:dark){:root{--bg:#0b0b0d;--card:#1c1c22;--tx:#f5f5f7;--mut:#9a9aa1;--line:rgba(255,255,255,.14);--glow1:rgba(123,108,246,.26);--glow2:rgba(31,181,163,.14)}}
@@ -107,28 +115,28 @@ body::before{display:none}
 <main>
  <div class="sect">Nos apps</div>
  <a class="app" id="app-mb" href="https://berinserg.github.io/monbudget/">
-  <img src="monbudget.png" alt="">
+  <img src="monbudget.webp" alt="" width="64" height="64">
   <div class="t"><b>MonBudget</b><span>Ton budget du mois, enfin clair et serein.</span></div>
   <span class="go">Ouvrir</span>
  </a>
- <div class="shots" id="shots-mb" aria-label="Captures d’écran de MonBudget">
-  <figure class="shot"><figcaption>Ton reste du mois, d’un coup d’œil</figcaption><div class="ph"><img src="captures/monbudget-1.jpg?v=3" alt="MonBudget : Ton reste du mois, d’un coup d’œil" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Tes charges, prélevées à leur date</figcaption><div class="ph"><img src="captures/monbudget-2.jpg?v=3" alt="MonBudget : Tes charges, prélevées à leur date" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Tes projets, avec un plan clair</figcaption><div class="ph"><img src="captures/monbudget-3.jpg?v=3" alt="MonBudget : Tes projets, avec un plan clair" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Ton bilan et tes prévisions</figcaption><div class="ph"><img src="captures/monbudget-4.jpg?v=3" alt="MonBudget : Ton bilan et tes prévisions" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Tes paiements en plusieurs fois</figcaption><div class="ph"><img src="captures/monbudget-5.jpg?v=3" alt="MonBudget : Tes paiements en plusieurs fois" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+ <div class="shots" id="shots-mb" tabindex="0" role="group" aria-label="Captures d’écran de MonBudget">
+  <figure class="shot"><figcaption>Ton reste du mois, d’un coup d’œil</figcaption><div class="ph"><img src="captures/monbudget-1.webp" alt="MonBudget : Ton reste du mois, d’un coup d’œil" width="390" height="844" fetchpriority="high"></div></figure>
+  <figure class="shot"><figcaption>Tes charges, prélevées à leur date</figcaption><div class="ph"><img src="captures/monbudget-2.webp" alt="MonBudget : Tes charges, prélevées à leur date" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Tes projets, avec un plan clair</figcaption><div class="ph"><img src="captures/monbudget-3.webp" alt="MonBudget : Tes projets, avec un plan clair" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Ton bilan et tes prévisions</figcaption><div class="ph"><img src="captures/monbudget-4.webp" alt="MonBudget : Ton bilan et tes prévisions" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Tes paiements en plusieurs fois</figcaption><div class="ph"><img src="captures/monbudget-5.webp" alt="MonBudget : Tes paiements en plusieurs fois" width="390" height="844" loading="lazy" decoding="async"></div></figure>
  </div>
  <a class="app" href="https://berinserg.github.io/curio/">
-  <img src="curio.png" alt="">
+  <img src="curio.webp" alt="" width="64" height="64">
   <div class="t"><b>Curio</b><span>Un sujet par jour, en 5, 10 ou 15 minutes.</span></div>
   <span class="go">Ouvrir</span>
  </a>
- <div class="shots" id="shots-cu" aria-label="Captures d’écran de Curio">
-  <figure class="shot"><figcaption>Ta séance du jour, en quelques minutes</figcaption><div class="ph"><img src="captures/curio-1.jpg?v=3" alt="Curio : Ta séance du jour, en quelques minutes" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Des vidéos animées, à ton rythme</figcaption><div class="ph"><img src="captures/curio-2.jpg?v=3" alt="Curio : Des vidéos animées, à ton rythme" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Des exercices pour bien retenir</figcaption><div class="ph"><img src="captures/curio-3.jpg?v=3" alt="Curio : Des exercices pour bien retenir" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Un mot nouveau chaque jour</figcaption><div class="ph"><img src="captures/curio-4.jpg?v=3" alt="Curio : Un mot nouveau chaque jour" width="390" height="844" loading="lazy" decoding="async"></div></figure>
-  <figure class="shot"><figcaption>Des cartes à collectionner</figcaption><div class="ph"><img src="captures/curio-5.jpg?v=3" alt="Curio : Des cartes à collectionner" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+ <div class="shots" id="shots-cu" tabindex="0" role="group" aria-label="Captures d’écran de Curio">
+  <figure class="shot"><figcaption>Ta séance du jour, en quelques minutes</figcaption><div class="ph"><img src="captures/curio-1.webp" alt="Curio : Ta séance du jour, en quelques minutes" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Des vidéos animées, à ton rythme</figcaption><div class="ph"><img src="captures/curio-2.webp" alt="Curio : Des vidéos animées, à ton rythme" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Des exercices pour bien retenir</figcaption><div class="ph"><img src="captures/curio-3.webp" alt="Curio : Des exercices pour bien retenir" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Un mot nouveau chaque jour</figcaption><div class="ph"><img src="captures/curio-4.webp" alt="Curio : Un mot nouveau chaque jour" width="390" height="844" loading="lazy" decoding="async"></div></figure>
+  <figure class="shot"><figcaption>Des cartes à collectionner</figcaption><div class="ph"><img src="captures/curio-5.webp" alt="Curio : Des cartes à collectionner" width="390" height="844" loading="lazy" decoding="async"></div></figure>
  </div>
  <div class="sect">Nos engagements</div>
  <div class="vals">
